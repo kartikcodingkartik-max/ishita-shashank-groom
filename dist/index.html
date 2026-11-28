@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Ishita Weds Shashank | Royal Wedding Invitation</title>
+  <meta name="description" content="You are cordially invited to the royal wedding celebration on Friday, 11 December 2026 at Vijay Paradise, Jaipur." />
+  <meta property="og:title" content="Ishita Weds Shashank | Royal Wedding Invitation" />
+  <meta property="og:description" content="You are cordially invited to the royal wedding celebration on Friday, 11 December 2026 at Vijay Paradise, Jaipur." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#FAF5EA" />
+
+  <!-- Google Fonts: Royal Serif, Calligraphy & Authentic Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" crossorigin href="/assets/index-vL404RAE.css">
+</head>
+<body class="locked">
+  <!-- Ambient Golden Shimmer Canvas -->
+  <canvas id="petal-canvas" aria-hidden="true"></canvas>
+
+  <!-- =================================================================== -->
+  <!--  OPENING ROYAL CURTAIN OVERLAY (LOCKS SCROLL UNTIL "TAP TO OPEN")   -->
+  <!-- =================================================================== -->
+  <div id="curtain-overlay" class="curtain-overlay" role="dialog" aria-modal="true" aria-label="Wedding Invitation Cover">
+    <div class="curtain-panel curtain-left" aria-hidden="true"></div>
+    <div class="curtain-panel curtain-right" aria-hidden="true"></div>
+
+    <div class="curtain-content">
+      <div class="curtain-frame">
+        <!-- Ornate Corner Flourishes -->
+        <span class="corner corner-tl" aria-hidden="true"></span>
+        <span class="corner corner-tr" aria-hidden="true"></span>
+        <span class="corner corner-bl" aria-hidden="true"></span>
+        <span class="corner corner-br" aria-hidden="true"></span>
+
+        <div class="curtain-invocations">
+          <span class="devanagari" data-bind="invocations.topLeft"></span>
+          <span class="invocation-dot">✦</span>
+          <span class="devanagari" data-bind="invocations.topRight"></span>
+        </div>
+
+        <div class="curtain-ganesha-wrap">
+          <img class="ganesha-img curtain-ganesha" data-ganesha-img alt="Shree Ganesh" />
+        </div>
+
+        <div class="monogram-crest" aria-hidden="true">
+          <span class="monogram-letter" id="mono-first"></span>
+          <span class="monogram-amp">&amp;</span>
+          <span class="monogram-letter" id="mono-second"></span>
+        </div>
+
+        <p class="curtain-kicker">You Are Cordially Invited</p>
+        <h1 class="curtain-names" id="curtain-couple-names"></h1>
+        <p class="curtain-date" data-bind="weddingShortDate"></p>
+
+        <button id="open-invite-btn" class="royal-open-btn" type="button">
+          <span class="btn-shimmer" aria-hidden="true"></span>
+          <span class="btn-seal-ring" aria-hidden="true">❖</span>
+          <span class="btn-label">Tap to Open</span>
+          <span class="btn-seal-ring" aria-hidden="true">❖</span>
+        </button>
+
+        <p class="curtain-hint">Sound turns on for the full experience</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================== -->
+  <!--  MAIN ROYAL WEDDING INVITATION                                      -->
+  <!-- =================================================================== -->
+  <main id="main-invitation" class="main-invitation" aria-hidden="true">
+
+    <!-- Top Ornamental Border Bar -->
+    <div class="royal-top-strip" aria-hidden="true"></div>
+
+    <!-- HERO / MAIN INVITATION CARD SECTION -->
+    <section id="hero" class="section hero-section">
+      <div class="jharokha-card reveal">
+        <span class="corner corner-tl" aria-hidden="true"></span>
+        <span class="corner corner-tr" aria-hidden="true"></span>
+        <span class="corner corner-bl" aria-hidden="true"></span>
+        <span class="corner corner-br" aria-hidden="true"></span>
+
+        <!-- Sacred Invocations -->
+        <div class="sacred-header">
+          <span class="devanagari" data-bind="invocations.topLeft"></span>
+          <span class="invocation-sep">❖</span>
+          <span class="devanagari" data-bind="invocations.topRight"></span>
+        </div>
+
+        <!-- Ganesha Artwork -->
+        <div class="hero-ganesha-wrap">
+          <div class="ganesha-halo" aria-hidden="true"></div>
+          <img class="ganesha-img hero-ganesha" data-ganesha-img alt="Lord Ganesha" />
+        </div>
+
+        <!-- Shloka 1 -->
+        <div class="shloka-block">
+          <p class="devanagari shloka-line" data-bind="invocations.heroShlokaLine1"></p>
+          <p class="devanagari shloka-line" data-bind="invocations.heroShlokaLine2"></p>
+        </div>
+
+        <div class="gold-divider" aria-hidden="true"><span>✦</span></div>
+
+        <!-- Host Grandparents Introduction -->
+        <div class="host-intro">
+          <p class="host-blessing" id="host-intro-text"></p>
+          <p class="host-elders" id="host-family-lead"></p>
+          <p class="host-subline" id="host-subline-text"></p>
+        </div>
+
+        <!-- Couple Showcase (Order dynamically matches Bride or Groom side) -->
+        <div class="couple-showcase">
+          <div class="person-block" id="person-primary"></div>
+
+          <div class="weds-emblem">
+            <span class="weds-line"></span>
+            <span class="weds-script">Weds</span>
+            <!-- <span class="weds-hindi devanagari">संग</span> -->
+            <span class="weds-line"></span>
+          </div>
+
+          <div class="person-block" id="person-secondary"></div>
+        </div>
+
+        <div class="gold-divider" aria-hidden="true"><span>❖</span></div>
+
+        <!-- Mangal Parinayotsav Closing -->
+        <div class="parinay-block">
+          <p class="devanagari parinay-title">।। मंगल परिणयोत्सव ।।</p>
+          <p class="parinay-note">
+            Please grace this auspicious occasion with your presence and shower your warm blessings upon the couple.
+          </p>
+        </div>
+
+        <!-- Date & City Ribbon -->
+        <div class="date-ribbon">
+          <span class="ribbon-date" data-bind="weddingDateDisplay"></span>
+          <span class="ribbon-dot">•</span>
+          <span class="ribbon-city" data-bind="venue.city"></span>
+        </div>
+      </div>
+
+      <a href="#countdown" class="scroll-cue" aria-label="Scroll to countdown">
+        <span>Scroll to Explore</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- COUNTDOWN & SAVE THE DATE SECTION -->
+    <section id="countdown" class="section countdown-section">
+      <div class="section-inner reveal">
+        <p class="section-kicker">The Countdown</p>
+        <h2 class="section-title">Save the Date</h2>
+        <div class="gold-divider compact" aria-hidden="true"><span>✦</span></div>
+
+        <div class="countdown-grid" id="countdown-timer" aria-live="polite">
+          <div class="time-card">
+            <span class="time-num" id="cd-days">00</span>
+            <span class="time-label">Days</span>
+          </div>
+          <div class="time-card">
+            <span class="time-num" id="cd-hours">00</span>
+            <span class="time-label">Hours</span>
+          </div>
+          <div class="time-card">
+            <span class="time-num" id="cd-mins">00</span>
+            <span class="time-label">Minutes</span>
+          </div>
+          <div class="time-card">
+            <span class="time-num" id="cd-secs">00</span>
+            <span class="time-label">Seconds</span>
+          </div>
+        </div>
+
+        <p class="countdown-sub" id="countdown-message">Until the celebrations begin</p>
+
+        <div class="calendar-actions">
+          <a id="google-cal-btn" class="royal-btn primary" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            <span>Google Calendar (Android)</span>
+          </a>
+          <button id="apple-cal-btn" class="royal-btn outline" type="button">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 3v12m0 0l-4-4m4 4l4-4" />
+              <path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+            </svg>
+            <span>Apple / iOS Calendar (.ics)</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANGALIK KARYAKRAM (EVENTS TIMELINE) -->
+    <section id="events" class="section events-section">
+      <div class="section-inner">
+        <div class="reveal">
+          <div class="shloka-block small">
+            <p class="devanagari shloka-line" data-bind="invocations.eventsShlokaLine1"></p>
+            <p class="devanagari shloka-line" data-bind="invocations.eventsShlokaLine2"></p>
+          </div>
+          <p class="section-kicker devanagari">卐 मांगलिक कार्यक्रम 卐</p>
+          <h2 class="section-title">Wedding Celebrations</h2>
+          <div class="gold-divider compact" aria-hidden="true"><span>❖</span></div>
+        </div>
+
+        <div id="events-container" class="events-timeline"></div>
+      </div>
+    </section>
+
+    <!-- VENUE SECTION -->
+    <section id="venue" class="section venue-section">
+      <div class="section-inner reveal">
+        <p class="section-kicker devanagari">विवाह स्थल</p>
+        <h2 class="section-title">The Venue</h2>
+        <div class="gold-divider compact" aria-hidden="true"><span>✦</span></div>
+
+        <div class="venue-card">
+          <span class="corner corner-tl" aria-hidden="true"></span>
+          <span class="corner corner-tr" aria-hidden="true"></span>
+          <span class="corner corner-bl" aria-hidden="true"></span>
+          <span class="corner corner-br" aria-hidden="true"></span>
+
+          <div class="venue-arch-icon" aria-hidden="true">
+            <svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M24 6C16.5 6 11 11.5 11 19c0 9.5 13 22 13 22s13-12.5 13-22c0-7.5-5.5-13-13-13z" />
+              <circle cx="24" cy="19" r="4.5" />
+            </svg>
+          </div>
+
+          <h3 class="venue-name" data-bind="venue.name"></h3>
+          <p class="venue-name-hindi devanagari" data-bind="venue.nameHindi"></p>
+          <p class="venue-address" data-bind="venue.address"></p>
+          <p class="venue-address-hindi devanagari" data-bind="venue.addressHindi"></p>
+
+          <a id="venue-map-btn" class="royal-btn primary" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <polygon points="3 11 22 2 13 21 11 13 3 11" />
+            </svg>
+            <span>Open in Google Maps</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURATED MOMENTS PHOTO GALLERY -->
+    <section id="gallery" class="section gallery-section">
+      <div class="section-inner">
+        <div class="reveal">
+          <p class="section-kicker">Cherished Moments</p>
+          <h2 class="section-title">Our Gallery</h2>
+          <div class="gold-divider compact" aria-hidden="true"><span>✦</span></div>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- WHATSAPP RSVP SECTION -->
+    <section id="rsvp" class="section rsvp-section">
+      <div class="section-inner reveal">
+        <p class="section-kicker">Be Our Honored Guest</p>
+        <h2 class="section-title">RSVP &amp; Blessings</h2>
+        <div class="gold-divider compact" aria-hidden="true"><span>❖</span></div>
+        <p class="rsvp-subtitle">
+          Kindly confirm your presence so we can welcome you with warmth and joy.
+        </p>
+
+        <form id="rsvp-form" class="rsvp-card">
+          <span class="corner corner-tl" aria-hidden="true"></span>
+          <span class="corner corner-tr" aria-hidden="true"></span>
+          <span class="corner corner-bl" aria-hidden="true"></span>
+          <span class="corner corner-br" aria-hidden="true"></span>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rsvp-name">Your Full Name *</label>
+              <input type="text" id="rsvp-name" name="name" placeholder="e.g. Rajesh Sharma & Family" required />
+            </div>
+            <div class="form-group">
+              <label for="rsvp-guests">Number of Guests</label>
+              <select id="rsvp-guests" name="guests">
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6+">6+ Guests (Family)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Will you be attending?</label>
+            <div class="attendance-pills">
+              <label class="pill-option">
+                <input type="radio" name="attendance" value="Joyfully Accepts" checked />
+                <span>✦ Joyfully Accepts</span>
+              </label>
+              <label class="pill-option">
+                <input type="radio" name="attendance" value="Sending Blessings from Afar" />
+                <span>Sending Blessings</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="rsvp-message">Blessings or Note for the Couple (Optional)</label>
+            <textarea id="rsvp-message" name="message" rows="3" placeholder="Wishing you both a lifetime of happiness..."></textarea>
+          </div>
+
+          <button type="submit" class="royal-btn primary full-width">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+            </svg>
+            <span>Send RSVP via WhatsApp</span>
+          </button>
+
+          <p class="rsvp-direct-phone">
+            Or reach out directly: <a id="rsvp-phone-link" href="#"></a>
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="royal-footer">
+      <div class="footer-monogram" id="footer-monogram"></div>
+      <p class="footer-regards">With Love &amp; Warm Regards</p>
+      <p class="footer-family" id="footer-family"></p>
+      <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">
+        ↑ Back to Top
+      </button>
+    </footer>
+  </main>
+
+  <!-- FLOATING MUSIC TOGGLE -->
+  <button id="music-toggle" class="music-fab hidden" type="button" aria-label="Toggle wedding music" title="Toggle Music">
+    <span class="music-disc" aria-hidden="true">♪</span>
+  </button>
+
+  <!-- GALLERY LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo Viewer" hidden>
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close">&times;</button>
+    <button class="lightbox-nav prev" id="lightbox-prev" type="button" aria-label="Previous">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-nav next" id="lightbox-next" type="button" aria-label="Next">&#8250;</button>
+  </div>
+
+  <!-- Background Audio Element -->
+  <audio id="bg-music" loop preload="auto"></audio>
+
+  <!-- Side Selector + Scripts -->
+  <script>
+    window.INVITE_SIDE = "groom";
+    window.BASE_PATH = "./";
+  </script>
+  <script src="./config.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

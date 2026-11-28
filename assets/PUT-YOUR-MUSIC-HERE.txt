@@ -1,0 +1,2 @@
+Drop your wedding shehnai/flute MP3 track in this folder and name it: music.mp3
+It will automatically start playing when guests tap 'Tap to Open'.
