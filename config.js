@@ -66,7 +66,7 @@ window.WEDDING_CONFIG = {
     nameHindi: "शशांक",
     initial: "S",
     relationToGrandparents: "",
-    grandparents: "Smt. Pushpa Devi & Late Shri Kailash Chandra Sharma",
+    grandparents: "Smt. Pushpa Devi & Late Shri Kailash Chand Sharma",
     relationToParents: "Son of",
     parents: "Smt. Babita & Shri Deepak Sharma",
     residence: "Moti Doongri, Jaipur"
@@ -190,7 +190,7 @@ window.WEDDING_CONFIG = {
       rsvpWhatsApp: "919928151517",
       rsvpDisplayPhone: "+91 99281 51517",
       hostIntro: "With the boundless grace of the Almighty,",
-      hostFamilyLead: "Smt. Pushpa Devi & Late Shri Kailash Chandra Sharma",
+      hostFamilyLead: "Smt. Pushpa Devi & Late Shri Kailash Chand Sharma",
       hostSubline: "cordially invite you to grace the auspicious wedding ceremony of their beloved grandson",
       footerFamily: "The Sharma Family · Moti Doongri, Jaipur",
       baraatNote: "Baraat departs from residence by bus on 11 Dec 2026 at 5:00 PM, assembles at Hotel Arna Palace, and proceeds to Vijay Paradise, SKIT College Road.",
